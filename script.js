@@ -103,7 +103,7 @@
       sent.querySelector("a").href = url;
       sent.hidden = false;
       var win = window.open(url, "_blank");
-      if (win) win.opener = null; else location.href = url;
+      if (win) win.opener = null; else if (window.top === window) location.href = url;
       sent.focus();
     });
   });
