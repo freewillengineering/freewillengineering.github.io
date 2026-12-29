@@ -21,6 +21,9 @@ Search the HTML files for `TO CONFIRM`. Replace the whole tag, from `<mark class
 ## Add a project
 Open `work.html` and follow the note above the project list.
 
+## Add a Printable Catalogue item or price
+Open `3d-printing.html`, find `Printable Catalogue`, and follow the note above the list.
+
 ## Change the logo
 Upload `images/logo.svg`, then replace `images/logo.png` with `images/logo.svg` in every HTML file (header and footer).
 
