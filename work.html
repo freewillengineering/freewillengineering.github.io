@@ -14,7 +14,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add("js")</script>
+  <script>document.documentElement.classList.add("js");if(/[?&]notes/.test(location.search))document.documentElement.classList.add("notes")</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -40,14 +40,14 @@
       <div class="wrap">
         <div class="head">
           <h1>Things we have designed, built and printed.</h1>
-          <p class="lead">Choose a service to see only that kind of work. Each project says who it was made for.</p>
+          <p class="lead">Choose a service to see only that kind of work.<span class="wait"> Each project says who it was made for.</span></p>
         </div>
         <div class="filters" role="group" aria-label="Filter by service">
           <button type="button" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" data-filter="design" aria-pressed="false">Design</button>
-          <button type="button" data-filter="product" aria-pressed="false">Product development</button>
+          <button class="wait" type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button class="wait" type="button" data-filter="product" aria-pressed="false">Product development</button>
           <button type="button" data-filter="prototyping" aria-pressed="false">Prototyping</button>
-          <button type="button" data-filter="printing" aria-pressed="false">3D printing</button>
+          <button class="wait" type="button" data-filter="printing" aria-pressed="false">3D printing</button>
         </div>
         <p class="quiet" id="work-count" role="status" style="margin:-1rem 0 1.5rem"></p>
 
@@ -55,129 +55,123 @@
              data-service  one or more of: design product prototyping printing (separate with a space)
              the photo file name (in two places), the title, the description and the four facts -->
         <ul class="work three" style="list-style:none">
-        <li class="sheet" data-service="prototyping">
-          <div class="photo">
+        <li class="sheet wait" data-service="prototyping">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: drone on its landing and docking system]<b>images/drone-docking.jpg</b></span>
             <img src="images/drone-docking.jpg" alt="Drone landing and docking system" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h2>Drone landing and docking system</h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
+          <div class="text"><h2>Drone landing and docking system</h2><p><mark class="tc">[TO CONFIRM: permission to show this, then what it does and who it was for]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Prototyping, UAV</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
           </dl>
         </li>
 
         <li class="sheet" data-service="prototyping">
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: FarmBot rover on the ground, three-quarter view]<b>images/farmbot-rover.jpg</b></span>
             <img src="images/farmbot-rover.jpg" alt="FarmBot rover" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h2>FarmBot rover</h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
+          <div class="text"><h2>FarmBot rover</h2><p>A small rover that drives between crop rows, checks soil moisture and detects rain.</p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Prototyping, robotics</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div class="wait"><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
+            <div class="wait"><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
+            <div class="wait"><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div><dt>Electronics</dt><dd>ESP32, soil moisture and rain sensors</dd></div>
           </dl>
         </li>
 
-        <li class="sheet" data-service="design prototyping">
-          <div class="photo">
+        <li class="sheet wait" data-service="design prototyping">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: FPV optics mount, close up]<b>images/fpv-mount.jpg</b></span>
             <img src="images/fpv-mount.jpg" alt="3-axis FPV optics mount" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h2>3-axis FPV optics mount</h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
+          <div class="text"><h2>3-axis FPV optics mount</h2><p><mark class="tc">[TO CONFIRM: permission to show this, then what it does and who it was for]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Design, prototyping</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
           </dl>
         </li>
 
-        <li class="sheet" data-service="design prototyping">
-          <div class="photo">
+        <li class="sheet wait" data-service="design prototyping">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: UAV landing gear, CAD view or finished part]<b>images/uav-landing-gear.jpg</b></span>
             <img src="images/uav-landing-gear.jpg" alt="UAV landing gear" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h2>UAV landing gear</h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
+          <div class="text"><h2>UAV landing gear</h2><p><mark class="tc">[TO CONFIRM: permission to show this, then what it does and who it was for]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Design, prototyping</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
           </dl>
         </li>
 
         <li class="sheet" data-service="prototyping">
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: flight computer board, close up]<b>images/flight-computer.jpg</b></span>
             <img src="images/flight-computer.jpg" alt="Rocket flight computer" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h2>Rocket flight computer</h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
+          <div class="text"><h2>Rocket flight computer</h2><p>A small avionics board that logs altitude and motion, so a rocket flight can be analysed afterwards.</p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Prototyping, electronics</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div class="wait"><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
+            <div class="wait"><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
+            <div class="wait"><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div><dt>Electronics</dt><dd>Arduino Nano, BMP280, MPU6050, SD logging</dd></div>
           </dl>
         </li>
 
         <li class="sheet" data-service="prototyping">
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: marine drone, in water if possible]<b>images/marine-drone.jpg</b></span>
             <img src="images/marine-drone.jpg" alt="Marine drone" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h2>Marine drone</h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
+          <div class="text"><h2>Marine drone</h2><p>A radio-controlled boat that collects garbage floating on the surface of the water.</p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Prototyping, robotics</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div class="wait"><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
+            <div class="wait"><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
+            <div class="wait"><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div><dt>Control</dt><dd>Radio controlled</dd></div>
           </dl>
         </li>
 
-        <li class="sheet" data-service="product">
-          <div class="photo">
+        <li class="sheet wait" data-service="product">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: latest version]<b>images/journey-4-final.jpg</b></span>
             <img src="images/journey-4-final.jpg" alt="Project photo" loading="lazy" onerror="this.remove()">
           </div>
           <div class="text"><h2><mark class="tc">[TO CONFIRM: product name]</mark></h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Product development</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div class="wait"><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
+            <div class="wait"><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
+            <div class="wait"><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
           </dl>
         </li>
 
-        <li class="sheet" data-service="printing">
-          <div class="photo">
+        <li class="sheet wait" data-service="printing">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: finished building scale model, whole model in frame]<b>images/scale-model-main.jpg</b></span>
             <img src="images/scale-model-main.jpg" alt="Building scale model" loading="lazy" onerror="this.remove()">
           </div>
           <div class="text"><h2>Building scale model</h2><p><mark class="tc">[TO CONFIRM: building type, scale and finished size]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>3D printing</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div class="wait"><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
+            <div class="wait"><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
+            <div class="wait"><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
           </dl>
         </li>
 
-        <li class="sheet" data-service="printing">
-          <div class="photo">
+        <li class="sheet wait" data-service="printing">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a functional printed part, in use]<b>images/print-1.jpg</b></span>
             <img src="images/print-1.jpg" alt="Project photo" loading="lazy" onerror="this.remove()">
           </div>
           <div class="text"><h2><mark class="tc">[TO CONFIRM: printed part or assembly]</mark></h2><p><mark class="tc">[TO CONFIRM: what it does, in one or two lines]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>3D printing</dd></div>
-            <div><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
-            <div><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
-            <div><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
+            <div class="wait"><dt>Made for</dt><dd><mark class="tc">[TO CONFIRM: own, college or client]</mark></dd></div>
+            <div class="wait"><dt>Material</dt><dd><mark class="tc">[TO CONFIRM: material]</mark></dd></div>
+            <div class="wait"><dt>Status</dt><dd><mark class="tc">[TO CONFIRM: status]</mark></dd></div>
           </dl>
         </li>
         </ul>

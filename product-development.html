@@ -14,7 +14,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add("js")</script>
+  <script>document.documentElement.classList.add("js");if(/[?&]notes/.test(location.search))document.documentElement.classList.add("notes")</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -47,7 +47,7 @@
           </div>
         </div>
         <div class="sheet">
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: sketches, early versions and a later version of one product, laid out in order]<b>images/product-main.jpg</b></span>
             <img src="images/product-main.jpg" alt="Sketches and successive versions of a product" onerror="this.remove()">
           </div>
@@ -122,7 +122,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section wait">
       <div class="wrap split">
         <div>
           <h2>One product, start to finish</h2>
@@ -131,19 +131,19 @@
         <div style="display:grid;gap:1.5rem">
           <p><mark class="tc">[TO CONFIRM: choose one project and describe it in four lines: the problem, the first idea, what failed in testing, and where it is now]</mark></p>
           <div class="work">
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: first sketch]<b>images/journey-1-sketch.jpg</b></span>
             <img src="images/journey-1-sketch.jpg" alt="First sketch of the product" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: CAD design]<b>images/journey-2-cad.jpg</b></span>
             <img src="images/journey-2-cad.jpg" alt="CAD design of the product" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: first prototype]<b>images/journey-3-prototype.jpg</b></span>
             <img src="images/journey-3-prototype.jpg" alt="First prototype of the product" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: latest version]<b>images/journey-4-final.jpg</b></span>
             <img src="images/journey-4-final.jpg" alt="Latest version of the product" loading="lazy" onerror="this.remove()">
           </div>
@@ -161,7 +161,7 @@
         </div>
         <div>
         <div class="faq">
-          <details><summary>Will you keep my idea private?</summary><p><mark class="tc">[TO CONFIRM: your position on confidentiality and signing an NDA]</mark></p></details>
+          <details class="wait"><summary>Will you keep my idea private?</summary><p><mark class="tc">[TO CONFIRM: your position on confidentiality and signing an NDA]</mark></p></details>
           <details><summary>How long does it take?</summary><p>It depends on the product, so we give a timeline with each stage's quote rather than one guess for the whole project.</p></details>
           <details><summary>Can I start in the middle?</summary><p>Yes. If you already have a brief or a design, we review it and begin at the stage that fits.</p></details>
           <details><summary>Do you manufacture in quantity?</summary><p>We can 3D print short runs. For larger numbers, we prepare the files your manufacturer needs.</p></details>

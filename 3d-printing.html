@@ -14,7 +14,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add("js")</script>
+  <script>document.documentElement.classList.add("js");if(/[?&]notes/.test(location.search))document.documentElement.classList.add("notes")</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -49,8 +49,7 @@
         </div>
         <div class="sheet">
           <div class="photo">
-            <span class="photo-note" aria-hidden="true">[PHOTO: the Bambu Lab A1 part-way through a clean print]<b>images/printing-main.jpg</b></span>
-            <img src="images/printing-main.jpg" alt="A part being 3D printed on a Bambu Lab A1" onerror="this.remove()">
+            <img src="images/printing-main.jpg" width="1400" height="1050" alt="A batch of keychains on the bed of a Bambu Lab A1 printer">
           </div>
           <dl class="block">
             <div><dt>Materials</dt><dd>PLA and PETG</dd></div>
@@ -85,74 +84,76 @@
              the photo file name (in two places), the name, the description, the price, what can be changed,
              and the item name inside the WhatsApp link -->
         <ul class="work three" style="list-style:none">
-        <li class="sheet">
-          <div class="photo">
-            <span class="photo-note" aria-hidden="true">[PHOTO: business card stand with cards in it]<b>images/catalogue-card-stand.jpg</b></span>
-            <img src="images/catalogue-card-stand.jpg" alt="Business card stand, 3D printed" loading="lazy" onerror="this.remove()">
+        <li class="sheet feature">
+          <div class="pics">
+            <div class="photo"><img src="images/catalogue-card-holder-angle.jpg" width="1200" height="900" alt="Black 3D printed business card holder seen from an angle, with raised green lettering and a slot for cards" loading="lazy"></div>
+            <div class="photo"><img src="images/catalogue-card-holder-front.jpg" width="1200" height="900" alt="Front of the same card holder, with a shop name and WhatsApp number in raised green letters" loading="lazy"></div>
           </div>
-          <div class="text"><h3>Business card stand</h3><p>Holds your cards on a desk or shop counter.</p></div>
+          <div class="text"><h3>Business card holder</h3><p>Holds your cards on a desk or shop counter, with your name and number on the front in raised letters. Different colours are available.</p></div>
           <dl class="block">
-            <div><dt>Fixed price</dt><dd><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
-            <div><dt>You can change</dt><dd>Name, logo, colour</dd></div>
+            <div><dt>Fixed price</dt><dd>₹220</dd></div>
+            <div><dt>You can change</dt><dd>Name, number, logo, colours</dd></div>
           </dl>
-          <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Business%20card%20stand%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Business card stand on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
+          <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Business%20card%20holder%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Business card holder on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
         </li>
-        <li class="sheet">
-          <div class="photo">
-            <span class="photo-note" aria-hidden="true">[PHOTO: keychain with a name on it, next to keys]<b>images/catalogue-keychain.jpg</b></span>
-            <img src="images/catalogue-keychain.jpg" alt="Keychain, 3D printed" loading="lazy" onerror="this.remove()">
+        <li class="sheet feature">
+          <div class="pics mixed">
+            <div class="photo"><img src="images/catalogue-name-stand-front.jpg" width="1200" height="800" alt="3D printed table name stand from the front, with a name in raised black letters on a grey plate" loading="lazy"></div>
+            <div class="photo"><img src="images/catalogue-name-stand-angle.jpg" width="880" height="1100" alt="The same name stand from the side, showing the tilted plate and solid base" loading="lazy"></div>
           </div>
-          <div class="text"><h3>Keychain</h3><p>A small tag for keys, bags or giveaways.</p></div>
+          <div class="text"><h3>Table name stand</h3><p>Your name in raised letters on a tilted plate, with a solid base that stands on a desk or reception table. Different colours are available.</p></div>
           <dl class="block">
-            <div><dt>Fixed price</dt><dd><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
-            <div><dt>You can change</dt><dd>Name, logo, shape, colour</dd></div>
+            <div><dt>Fixed price</dt><dd>₹270</dd></div>
+            <div><dt>You can change</dt><dd>Name, job title, colours</dd></div>
+          </dl>
+          <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Table%20name%20stand%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Table name stand on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
+        </li>
+        <li class="sheet feature">
+          <div class="pics strip">
+            <div class="photo"><img src="images/catalogue-keychain-batch.jpg" width="1200" height="900" alt="Seven black and green logo keychains printed together on one bed, some with a different name on each" loading="lazy"></div>
+            <div class="photo"><img src="images/catalogue-keychain-advocate.jpg" width="800" height="800" alt="Black keychain with a name and an advocate&#39;s neckband in raised grey" loading="lazy"></div>
+            <div class="photo"><img src="images/catalogue-keychain-red.jpg" width="800" height="800" alt="Red ring keychain with a shop name in raised black letters" loading="lazy"></div>
+            <div class="photo"><img src="images/catalogue-keychain-green.jpg" width="800" height="800" alt="Green ring keychain with a shop name in raised black letters" loading="lazy"></div>
+          </div>
+          <div class="text"><h3>Keychain</h3><p>Made with your own logo, in more than one colour. Order one, or a batch with a different name on each for a team, event or shop.</p></div>
+          <dl class="block">
+            <div><dt>Fixed price</dt><dd>₹80 each</dd></div>
+            <div><dt>You can change</dt><dd>Logo, name, shape, colours</dd></div>
           </dl>
           <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Keychain%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Keychain on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
         </li>
-        <li class="sheet">
-          <div class="photo">
-            <span class="photo-note" aria-hidden="true">[PHOTO: desk name plate, front view]<b>images/catalogue-name-plate.jpg</b></span>
-            <img src="images/catalogue-name-plate.jpg" alt="Desk name plate, 3D printed" loading="lazy" onerror="this.remove()">
-          </div>
-          <div class="text"><h3>Desk name plate</h3><p>Raised lettering that stands on its own.</p></div>
-          <dl class="block">
-            <div><dt>Fixed price</dt><dd><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
-            <div><dt>You can change</dt><dd>Name, job title, colour</dd></div>
-          </dl>
-          <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Desk%20name%20plate%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Desk name plate on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
-        </li>
-        <li class="sheet">
-          <div class="photo">
+        <li class="sheet wait">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: phone stand with a phone on it]<b>images/catalogue-phone-stand.jpg</b></span>
             <img src="images/catalogue-phone-stand.jpg" alt="Phone stand, 3D printed" loading="lazy" onerror="this.remove()">
           </div>
           <div class="text"><h3>Phone stand</h3><p>Holds a phone upright at a comfortable angle.</p></div>
           <dl class="block">
-            <div><dt>Fixed price</dt><dd><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
+            <div><dt>Fixed price</dt><dd><span class="pub">Ask on WhatsApp</span><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
             <div><dt>You can change</dt><dd>Name, logo, colour</dd></div>
           </dl>
           <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Phone%20stand%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Phone stand on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
         </li>
-        <li class="sheet">
-          <div class="photo">
+        <li class="sheet wait">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: pen holder with pens in it]<b>images/catalogue-pen-holder.jpg</b></span>
             <img src="images/catalogue-pen-holder.jpg" alt="Pen holder, 3D printed" loading="lazy" onerror="this.remove()">
           </div>
           <div class="text"><h3>Pen holder</h3><p>Keeps pens and small tools in one place.</p></div>
           <dl class="block">
-            <div><dt>Fixed price</dt><dd><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
+            <div><dt>Fixed price</dt><dd><span class="pub">Ask on WhatsApp</span><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
             <div><dt>You can change</dt><dd>Name, logo, colour</dd></div>
           </dl>
           <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20Pen%20holder%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order Pen holder on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
         </li>
-        <li class="sheet">
-          <div class="photo">
+        <li class="sheet wait">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: QR code stand on a shop counter]<b>images/catalogue-qr-stand.jpg</b></span>
             <img src="images/catalogue-qr-stand.jpg" alt="QR code stand, 3D printed" loading="lazy" onerror="this.remove()">
           </div>
           <div class="text"><h3>QR code stand</h3><p>Shows your payment, menu or Instagram code on a counter.</p></div>
           <dl class="block">
-            <div><dt>Fixed price</dt><dd><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
+            <div><dt>Fixed price</dt><dd><span class="pub">Ask on WhatsApp</span><mark class="tc">[TO CONFIRM: price in ₹]</mark></dd></div>
             <div><dt>You can change</dt><dd>QR code, name, logo, colour</dd></div>
           </dl>
           <a class="btn order" href="https://wa.me/919601815879?text=Hello%20Freewill%20Engineering%2C%20I%20would%20like%20to%20order%20from%20the%20Printable%20Catalogue.%0AItem%3A%20QR%20code%20stand%0AName%2C%20text%20or%20logo%3A%20%0AColour%3A%20%0AQuantity%3A%20" aria-label="Order QR code stand on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.5 19z"/><path d="M8.5 11h7M8.5 14h4.5" stroke-linecap="round"/></svg>Order on WhatsApp</a>
@@ -220,17 +221,17 @@
           <p>To quote, we need plans and elevations or a 3D model, the scale or finished size you want, and the date you need it. Models are priced on request.</p>
           <div class="btns"><a class="btn" href="#quote" data-pick="set-model">Get a model quote</a></div>
         </div>
-        <div style="display:grid;gap:1rem">
-        <div class="photo">
+        <div class="wait" style="display:grid;gap:1rem">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: finished building scale model, whole model in frame]<b>images/scale-model-main.jpg</b></span>
             <img src="images/scale-model-main.jpg" alt="Architectural scale model of a building" loading="lazy" onerror="this.remove()">
           </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: model sections before assembly]<b>images/scale-model-sections.jpg</b></span>
             <img src="images/scale-model-sections.jpg" alt="Printed sections of a scale model before assembly" loading="lazy" onerror="this.remove()">
           </div>
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: close-up of windows or balconies]<b>images/scale-model-detail.jpg</b></span>
             <img src="images/scale-model-detail.jpg" alt="Close-up detail on a printed scale model" loading="lazy" onerror="this.remove()">
           </div>
@@ -254,7 +255,7 @@
           </tbody></table></div>
         <div class="split even" style="margin-top:2rem;align-items:start">
           <div><h3>A worked example</h3><p style="margin-top:0.5rem">A part that uses 50 grams costs ₹450 in PLA at the general rate, or ₹400 at the student rate. The same part in PETG is ₹550, or ₹500 for students. We tell you the weight before you agree.</p></div>
-          <div><h3>What changes the price</h3><ul class="ticks" style="margin-top:0.5rem"><li>Size, and how solid the part needs to be</li><li>Material: PLA or PETG</li><li>Number of pieces</li><li>Delivery, which is charged separately from the bill</li><li><mark class="tc">[TO CONFIRM: minimum order, and whether support material is charged]</mark></li></ul></div>
+          <div><h3>What changes the price</h3><ul class="ticks" style="margin-top:0.5rem"><li>Size, and how solid the part needs to be</li><li>Material: PLA or PETG</li><li>Number of pieces</li><li>Delivery, which is charged separately from the bill</li><li class="wait"><mark class="tc">[TO CONFIRM: minimum order, and whether support material is charged]</mark></li></ul></div>
         </div>
       </div>
     </section>
@@ -267,44 +268,44 @@
         <ol class="steps">
           <li><h3>Send the file</h3><p>STL or STEP is best. A drawing or a photo with measurements also works.</p></li>
           <li><h3>We check it</h3><p>We look at wall thickness, supports and fit, and tell you if something needs changing.</p></li>
-          <li><h3>We print it</h3><p>Printing starts when you approve the price. Usual turnaround: <mark class="tc">[TO CONFIRM: number of days]</mark>.</p></li>
-          <li><h3>You receive it</h3><p>We ship anywhere in India, or you can collect in Ahmedabad: <mark class="tc">[TO CONFIRM: collection area]</mark>.</p></li>
+          <li><h3>We print it</h3><p>Printing starts when you approve the price.<span class="wait"> Usual turnaround: <mark class="tc">[TO CONFIRM: number of days]</mark>.</span></p></li>
+          <li><h3>You receive it</h3><p>We ship anywhere in India, or you can collect in Ahmedabad<span class="wait">: <mark class="tc">[TO CONFIRM: collection area]</mark></span>.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section wait">
       <div class="wrap">
         <div class="head">
           <h2>Past prints</h2>
         </div>
         <div class="work three">
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a functional printed part, in use]<b>images/print-1.jpg</b></span>
             <img src="images/print-1.jpg" alt="Functional 3D printed part" loading="lazy" onerror="this.remove()">
           </div>
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a student project part]<b>images/print-2.jpg</b></span>
             <img src="images/print-2.jpg" alt="3D printed student project part" loading="lazy" onerror="this.remove()">
           </div>
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: an enclosure or bracket]<b>images/print-3.jpg</b></span>
             <img src="images/print-3.jpg" alt="3D printed enclosure" loading="lazy" onerror="this.remove()">
           </div>
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a model or display piece]<b>images/print-4.jpg</b></span>
             <img src="images/print-4.jpg" alt="3D printed display model" loading="lazy" onerror="this.remove()">
           </div>
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a PETG part]<b>images/print-5.jpg</b></span>
             <img src="images/print-5.jpg" alt="Part printed in PETG" loading="lazy" onerror="this.remove()">
           </div>
-        <div class="photo">
+        <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a multi-part assembly]<b>images/print-6.jpg</b></span>
             <img src="images/print-6.jpg" alt="Assembly of several printed parts" loading="lazy" onerror="this.remove()">
           </div>
         </div>
-        <div class="btns"><a class="btn btn-line" href="work.html#printing">See 3D printing work</a></div>
+        <div class="btns"><a class="btn btn-line wait" href="work.html#printing">See 3D printing work</a></div>
       </div>
     </section>
 
@@ -318,9 +319,9 @@
           <details><summary>I don't have an STL file. Can you still print it?</summary><p>Yes. Send a sketch, a photo with measurements or the part itself. If it needs modelling first, we quote that separately. <a href="design-services.html">See Design Services</a>.</p></details>
           <details><summary>Which colours can I choose?</summary><p>Colours are as per availability. Tell us the colour you want and we will confirm what we have before printing.</p></details>
           <details><summary>Can one part have more than one colour?</summary><p>Yes, where the colour changes at a set height. For anything more detailed, we print the pieces separately and join them.</p></details>
-          <details><summary>Who gets the student rate?</summary><p>Anyone currently studying. Proof needed: <mark class="tc">[TO CONFIRM: college ID or not]</mark>.</p></details>
+          <details><summary>Who gets the student rate?</summary><p>Anyone currently studying.<span class="wait"> Proof needed: <mark class="tc">[TO CONFIRM: college ID or not]</mark>.</span></p></details>
           <details><summary>Is delivery included in the price?</summary><p>No. We ship across India, and delivery is charged separately from the printing bill.</p></details>
-          <details><summary>What if a print arrives damaged?</summary><p><mark class="tc">[TO CONFIRM: your replacement policy]</mark></p></details>
+          <details class="wait"><summary>What if a print arrives damaged?</summary><p><mark class="tc">[TO CONFIRM: your replacement policy]</mark></p></details>
         </div>
         </div>
       </div>

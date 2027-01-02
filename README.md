@@ -10,13 +10,19 @@ Plain HTML, CSS and JavaScript. No build step. Live at https://freewillengineeri
 - `style.css` shared styles, `script.js` menu, quote forms and Work filter
 - `images/` photos and logo, `fonts/` the Archivo font (open licence)
 
+## Unfinished content
+Anything with the class `wait` is hidden from visitors. To see it, add `?notes` to the address,
+for example https://freewillengineering.github.io/index.html?notes
+
 ## Add a photo
-Each empty picture space shows a file name, such as `images/home-main.jpg`.
-Save your photo with exactly that name (lower case, `.jpg`) and upload it to `images/`.
-It appears everywhere that name is used. Keep photos under about 300 KB and 1600 px wide.
+1. In `?notes` view, each empty picture space shows a file name, such as `images/farmbot-rover.jpg`.
+2. Save your photo with exactly that name and upload it to `images/`. Keep it under about 300 KB and 1600 px wide.
+3. Find that file name in the HTML and change `photo wait` to `photo` just above it, on every page that uses it.
+   If a larger block around it also has `wait`, remove that too.
 
 ## Fill in a missing fact
-Search the HTML files for `TO CONFIRM`. Replace the whole tag, from `<mark class="tc">` to `</mark>`, with the fact.
+Search the HTML files for `TO CONFIRM`. Replace the whole tag, from `<mark class="tc">` to `</mark>`, with the fact,
+then remove `wait` from the element around it. For a catalogue price, also delete the `pub` text beside it.
 
 ## Add a project
 Open `work.html` and follow the note above the project list.

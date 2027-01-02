@@ -4,6 +4,15 @@
 
   var WHATSAPP = "919601815879";
 
+  /* ?notes shows unfinished content. Keep it on while moving between pages. */
+  var notes = document.documentElement.classList.contains("notes");
+  if (notes) {
+    document.querySelectorAll('a[href*=".html"]').forEach(function (a) {
+      if (a.origin === location.origin) a.search = "?notes";
+    });
+  }
+  var ready = function (el) { return notes || !el.classList.contains("wait"); };
+
   /* Menu on phones and tablets */
   var menuBtn = document.querySelector(".menu-btn");
   var nav = document.querySelector(".nav");
@@ -118,7 +127,7 @@
       cards.forEach(function (c) {
         var on = name === "all" || c.dataset.service.split(" ").indexOf(name) > -1;
         c.hidden = !on;
-        if (on) n++;
+        if (on && ready(c)) n++;
       });
       filters.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.filter === name)); });
       count.textContent = n + (n === 1 ? " project" : " projects");
@@ -126,12 +135,13 @@
     filters.forEach(function (b) {
       b.addEventListener("click", function () {
         show(b.dataset.filter);
-        history.replaceState(null, "", b.dataset.filter === "all" ? location.pathname : "#" + b.dataset.filter);
+        history.replaceState(null, "", b.dataset.filter === "all" ? location.pathname + location.search : "#" + b.dataset.filter);
       });
     });
     var fromHash = function () {
       var h = location.hash.slice(1);
-      show(document.querySelector('.filters [data-filter="' + CSS.escape(h) + '"]') ? h : "all");
+      var b = document.querySelector('.filters [data-filter="' + CSS.escape(h) + '"]');
+      show(b && ready(b) ? h : "all");
     };
     window.addEventListener("hashchange", fromHash);
     fromHash();

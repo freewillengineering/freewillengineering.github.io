@@ -14,7 +14,7 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add("js")</script>
+  <script>document.documentElement.classList.add("js");if(/[?&]notes/.test(location.search))document.documentElement.classList.add("notes")</script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -47,7 +47,7 @@
           </div>
         </div>
         <div class="sheet">
-          <div class="photo">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: a CAD model on screen with the real part beside it]<b>images/design-main.jpg</b></span>
             <img src="images/design-main.jpg" alt="CAD model on a screen beside the finished part" onerror="this.remove()">
           </div>
@@ -99,7 +99,7 @@
         <ul class="rows">
           <li><h3>3D model</h3><p>STEP for workshops and other CAD software, or STL for printing.</p></li>
           <li><h3>2D drawings</h3><p>PDF with dimensions, material and notes. DWG or DXF if your workshop needs it.</p></li>
-          <li><h3>Native file</h3><p>The editable source file: <mark class="tc">[TO CONFIRM: included, or charged extra]</mark>.</p></li>
+          <li class="wait"><h3>Native file</h3><p>The editable source file: <mark class="tc">[TO CONFIRM: included, or charged extra]</mark>.</p></li>
         </ul>
         </div>
       </div>
@@ -113,7 +113,7 @@
         <ol class="steps">
           <li><h3>Measure</h3><p>You send dimensions, photos or the part itself.</p></li>
           <li><h3>Model</h3><p>We build it in CAD and send you images to check.</p></li>
-          <li><h3>Review</h3><p>You mark what to change. Rounds included in the quote: <mark class="tc">[TO CONFIRM: number]</mark>.</p></li>
+          <li><h3>Review</h3><p>You mark what to change.<span class="wait"> Rounds included in the quote: <mark class="tc">[TO CONFIRM: number]</mark>.</span></p></li>
           <li><h3>Release</h3><p>You approve it and we send the final files.</p></li>
         </ol>
       </div>
@@ -135,34 +135,34 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section wait">
       <div class="wrap">
         <div class="head">
           <h2>Design work</h2>
         </div>
-        <ul class="work three">
-        <li class="sheet" data-service="design">
-          <div class="photo">
+        <ul class="work">
+        <li class="sheet wait" data-service="design">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: UAV landing gear, CAD view or finished part]<b>images/uav-landing-gear.jpg</b></span>
             <img src="images/uav-landing-gear.jpg" alt="UAV landing gear" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h3>UAV landing gear</h3><p><mark class="tc">[TO CONFIRM: what was designed, and why]</mark></p></div>
+          <div class="text"><h3>UAV landing gear</h3><p><mark class="tc">[TO CONFIRM: permission to show this, then what it does and who it was for]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Design</dd></div>
           </dl>
         </li>
-        <li class="sheet" data-service="design">
-          <div class="photo">
+        <li class="sheet wait" data-service="design">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: CAD view of the FPV mount, exploded if possible]<b>images/fpv-mount-cad.jpg</b></span>
             <img src="images/fpv-mount-cad.jpg" alt="3-axis FPV optics mount" loading="lazy" onerror="this.remove()">
           </div>
-          <div class="text"><h3>3-axis FPV optics mount</h3><p><mark class="tc">[TO CONFIRM: what was designed, and why]</mark></p></div>
+          <div class="text"><h3>3-axis FPV optics mount</h3><p><mark class="tc">[TO CONFIRM: permission to show this, then what it does and who it was for]</mark></p></div>
           <dl class="block">
             <div><dt>Service</dt><dd>Design</dd></div>
           </dl>
         </li>
-        <li class="sheet" data-service="design">
-          <div class="photo">
+        <li class="sheet wait" data-service="design">
+          <div class="photo wait">
             <span class="photo-note" aria-hidden="true">[PHOTO: before and after: sample part and CAD model]<b>images/design-project-3.jpg</b></span>
             <img src="images/design-project-3.jpg" alt="Project photo" loading="lazy" onerror="this.remove()">
           </div>
@@ -184,7 +184,7 @@
         <div>
         <div class="faq">
           <details><summary>Can you copy a part from photos alone?</summary><p>For simple shapes, often yes, if there is a ruler in the photo. For anything that has to fit, we need measurements or the part.</p></details>
-          <details><summary>Who owns the finished design?</summary><p><mark class="tc">[TO CONFIRM: for example, you do, once the bill is paid]</mark></p></details>
+          <details class="wait"><summary>Who owns the finished design?</summary><p><mark class="tc">[TO CONFIRM: for example, you do, once the bill is paid]</mark></p></details>
           <details><summary>Can you also make the part?</summary><p>Yes. We can print it, or build it as part of a working model. <a href="3d-printing.html">See 3D Printing</a> or <a href="prototyping.html">Prototyping</a>.</p></details>
           <details><summary>Do you do structural or civil drawings?</summary><p>No. We design mechanical parts and products. For buildings, we make scale models.</p></details>
         </div>
