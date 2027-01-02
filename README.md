@@ -35,3 +35,7 @@ Upload `images/logo.svg`, then replace `images/logo.png` with `images/logo.svg` 
 
 ## Move to a custom domain
 Replace `https://freewillengineering.github.io/` in the `og:` tags of every page and in the data block at the top of `index.html`.
+
+## After changing style.css or script.js
+Raise the number in `style.css?v=2` and `script.js?v=2` in every HTML file, so returning visitors get the new version.
+When replacing a photo, save it under a new file name for the same reason.
