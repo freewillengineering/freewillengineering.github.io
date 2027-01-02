@@ -291,11 +291,15 @@ tbody th { font-weight: 500; color: var(--slate); }
   html:not(.js) .site-head { position: static; }
   html:not(.js) .site-head .wrap, html:not(.js) .nav { flex-wrap: wrap; padding-block: 0.5rem; }
 }
-@media (max-width: 699px) {
+@media (max-width: 1099px) {
   .wa-bar { display: block; position: fixed; inset: auto 0 0; z-index: 15; background: var(--white); border-top: 1px solid var(--rule); padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom)); }
   .wa-bar .btn { width: 100%; }
   .typing .wa-bar { display: none; }
   body { padding-bottom: 5rem; }
+  /* The bar is always there, so page openers do not repeat the button */
+  .hero .btns a[href*="wa.me"] { display: none; }
+}
+@media (max-width: 699px) {
   .btns .btn { width: 100%; }
 }
 @media (min-width: 700px) {
