@@ -15,7 +15,7 @@ Anything with the class `wait` is hidden from visitors. To see it, add `?notes` 
 for example https://freewillengineering.github.io/index.html?notes
 
 ## Drawings
-The illustrations on Prototyping are in `images/art/`. They are drawings, not photos of finished work.
+The illustrations on Prototyping and Design Services are in `images/art/`. They are drawings, not photos of finished work.
 
 ## Add a photo
 1. In `?notes` view, each empty picture space shows a file name, such as `images/farmbot-rover.jpg`.
