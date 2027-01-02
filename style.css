@@ -166,6 +166,22 @@ html:not(.notes) .sheet > .drawing + .photo.wait + .block { border-top: var(--li
 .map .node .get { color: var(--ink); font-weight: 650; }
 .map .get span { display: block; font-size: 0.85rem; font-weight: 400; color: var(--slate); }
 
+/* Illustrated cards */
+.tint { background: var(--mist); }
+.shots { list-style: none; display: grid; gap: 1.5rem; }
+.shots > li { border: var(--line); background: var(--white); display: flex; flex-direction: column; }
+.shots .pic { background: var(--mist); border-bottom: var(--line); padding: 1rem; }
+.mist .shots .pic { background: #E6E1EF; }
+.shots .pic img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+.wide-art .pic img { aspect-ratio: 3 / 2; }
+.shots .text { padding: 1.1rem 1.1rem 1.3rem; display: grid; gap: 0.4rem; align-content: start; }
+.shots h3 { font-size: 1.35rem; font-stretch: 115%; line-height: 1.2; }
+.shots p { color: var(--slate); line-height: 1.45; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+.tags li { border: 1px solid var(--rule); padding: 0.2rem 0.6rem; font-size: 0.95rem; }
+.steps-art { counter-reset: s; }
+.steps-art h3::before { counter-increment: s; content: counter(s) " "; color: var(--purple); }
+
 /* Tables */
 .table { overflow-x: auto; border: var(--line); background: var(--white); }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -293,7 +309,18 @@ tbody th { font-weight: 500; color: var(--slate); }
   .steps { grid-template-columns: repeat(4, 1fr); }
   .steps.three { grid-template-columns: repeat(3, 1fr); }
 }
+@media (max-width: 699px) {
+  .shots.rows-art { gap: 1rem; }
+  .shots.rows-art > li { display: grid; grid-template-columns: 8.5rem 1fr; align-items: center; }
+  .shots.rows-art .pic { border-bottom: 0; border-right: var(--line); padding: 0.6rem; height: 100%; display: grid; align-items: center; }
+  .shots.rows-art h3 { font-size: 1.15rem; }
+}
+@media (min-width: 700px) { .shots.two, .shots.four { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) {
+  .shots.three { grid-template-columns: repeat(3, 1fr); }
+  .shots.four { grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .shots.four { padding-right: 2px; }
+  .shots.four > li { margin-right: -2px; }
   .map .hub { margin-inline: auto; font-size: 1.6rem; padding: 1rem 2.25rem; }
   .map .branches { display: block; width: 100%; height: 90px; fill: none; stroke: var(--purple); stroke-width: 3; }
   .map ol { display: grid; grid-template-columns: repeat(5, 1fr); margin: 0 -0.75rem; width: calc(100% + 1.5rem); }

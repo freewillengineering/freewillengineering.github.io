@@ -14,6 +14,9 @@ Plain HTML, CSS and JavaScript. No build step. Live at https://freewillengineeri
 Anything with the class `wait` is hidden from visitors. To see it, add `?notes` to the address,
 for example https://freewillengineering.github.io/index.html?notes
 
+## Drawings
+The illustrations on Prototyping are in `images/art/`. They are drawings, not photos of finished work.
+
 ## Add a photo
 1. In `?notes` view, each empty picture space shows a file name, such as `images/farmbot-rover.jpg`.
 2. Save your photo with exactly that name and upload it to `images/`. Keep it under about 300 KB and 1600 px wide.
