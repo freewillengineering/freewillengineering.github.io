@@ -13,7 +13,7 @@
   <meta property="og:image" content="https://freewillengineering.github.io/images/share.png">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script>document.documentElement.classList.add("js");if(/[?&]notes/.test(location.search))document.documentElement.classList.add("notes")</script>
   <script src="script.js?v=2" defer></script>
 </head>
@@ -80,13 +80,32 @@
           <h2>The five stages</h2>
           <p class="lead">You can stop at the end of any stage and keep what was made.</p>
         </div>
-        <ol style="list-style:none">
-          <li class="stage"><div><h3 class="big">1. Define</h3><p class="quiet" style="margin-top:0.5rem">We agree what the product must do, for whom, and at what cost.</p></div><dl><div><dt>You decide</dt><dd>Which features are essential</dd></div><div><dt>You get</dt><dd>A short written brief</dd></div><div><dt>If you stop here</dt><dd>You have a clear brief to take anywhere</dd></div></dl></li>
-          <li class="stage"><div><h3 class="big">2. Concept</h3><p class="quiet" style="margin-top:0.5rem">We explore different ways to solve it and compare them.</p></div><dl><div><dt>You decide</dt><dd>Which direction to follow</dd></div><div><dt>You get</dt><dd>Concept sketches with pros and cons</dd></div><div><dt>If you stop here</dt><dd>You know which approaches are worth money</dd></div></dl></li>
-          <li class="stage"><div><h3 class="big">3. Detailed design</h3><p class="quiet" style="margin-top:0.5rem">The chosen concept becomes real parts with materials and dimensions.</p></div><dl><div><dt>You decide</dt><dd>Size, look and materials</dd></div><div><dt>You get</dt><dd>A full design with a parts list</dd></div><div><dt>If you stop here</dt><dd>You own a design you can come back to</dd></div></dl></li>
-          <li class="stage"><div><h3 class="big">4. Prototype and test</h3><p class="quiet" style="margin-top:0.5rem">We build it, use it, find what fails and fix it.</p></div><dl><div><dt>You decide</dt><dd>What to change before the next version</dd></div><div><dt>You get</dt><dd>A tested prototype and a list of findings</dd></div><div><dt>If you stop here</dt><dd>You can show it to users or investors</dd></div></dl></li>
-          <li class="stage"><div><h3 class="big">5. Prepare for production</h3><p class="quiet" style="margin-top:0.5rem">We adjust the design to suit how it will be made in quantity.</p></div><dl><div><dt>You decide</dt><dd>How many to make first</dd></div><div><dt>You get</dt><dd>Final files and notes for your manufacturer</dd></div><div><dt>If you stop here</dt><dd>You can ask manufacturers for prices</dd></div></dl></li>
-        </ol>
+        <div class="map">
+          <p class="hub">Your idea</p>
+          <svg class="branches" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M500 0C500 55 92 35 92 90" vector-effect="non-scaling-stroke"/><path d="M500 0C500 55 296 35 296 90" vector-effect="non-scaling-stroke"/><path d="M500 0C500 55 500 35 500 90" vector-effect="non-scaling-stroke"/><path d="M500 0C500 55 704 35 704 90" vector-effect="non-scaling-stroke"/><path d="M500 0C500 55 908 35 908 90" vector-effect="non-scaling-stroke"/></svg>
+          <ol>
+          <li>
+            <div class="tile"><svg class="art" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 14h52v72H34z"/><path d="M48 9h24v10H48z" fill="var(--mist)"/><g class="hi"><path d="M43 36l4 4 7-8M43 53l4 4 7-8M43 70l4 4 7-8"/></g><path d="M62 37h15M62 54h15M62 71h10"/></svg></div>
+            <div class="node"><h3><span>1</span> Define</h3><p>What must it do?</p><p class="get"><span>You get</span> A short brief</p></div>
+          </li>
+          <li>
+            <div class="tile"><svg class="art" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-dasharray="5 5" stroke-width="2.5"><path d="M10 40V44H38L26 16L18 41"/><path d="M84 16H100V44H84M84 44H112"/></g><g class="hi" transform="translate(21 30) scale(.68)" stroke-width="4.6"><path d="M26 68V78H92L70 28L46 72"/></g><path class="hi" d="M34 92c14 5 40 5 54 0" stroke-width="2.5"/></svg></div>
+            <div class="node"><h3><span>2</span> Concept</h3><p>Which way is best?</p><p class="get"><span>You get</span> Sketches to compare</p></div>
+          </li>
+          <li>
+            <div class="tile"><svg class="art" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 68V78H92L70 28L46 72"/><g class="hi" stroke-width="2"><path d="M26 86v8M92 86v8M26 90H92M78 28h28M98 78h8M102 28V78"/><path d="M58 78a13 13 0 0 0-6-11"/></g></svg></div>
+            <div class="node"><h3><span>3</span> Detailed design</h3><p>Real sizes and materials</p><p class="get"><span>You get</span> Full design and parts list</p></div>
+          </li>
+          <li>
+            <div class="tile"><svg class="art" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 68V78H92L70 28L46 72H33V68Z" fill="currentColor"/><path d="M37 69L60 23" stroke="#8D8997" stroke-width="7"/><g class="ok"><circle cx="96" cy="26" r="15" fill="var(--purple)" stroke="none"/><path d="M89 26l5 5 9-10" stroke="#fff"/></g></svg></div>
+            <div class="node"><h3><span>4</span> Prototype and test</h3><p>Build it, use it, fix it</p><p class="get"><span>You get</span> A tested prototype</p></div>
+          </li>
+          <li>
+            <div class="tile"><svg class="art" viewBox="0 0 120 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(30 -6) scale(.56)" stroke-width="5"><path d="M26 68V78H92L70 28L46 72H33V68Z" fill="currentColor"/></g><g transform="translate(0 38) scale(.56)" stroke-width="5"><path d="M26 68V78H92L70 28L46 72H33V68Z" fill="currentColor"/></g><g transform="translate(58 38) scale(.56)" stroke-width="5"><path d="M26 68V78H92L70 28L46 72H33V68Z" fill="currentColor"/></g></svg></div>
+            <div class="node"><h3><span>5</span> Production</h3><p>Ready to make in quantity</p><p class="get"><span>You get</span> Files for your manufacturer</p></div>
+          </li>
+          </ol>
+        </div>
       </div>
     </section>
 
