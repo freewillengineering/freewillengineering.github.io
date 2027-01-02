@@ -182,6 +182,17 @@ html:not(.notes) .sheet > .drawing + .photo.wait + .block { border-top: var(--li
 .steps-art { counter-reset: s; }
 .steps-art h3::before { counter-increment: s; content: counter(s) " "; color: var(--purple); }
 
+/* Home: About */
+.say { font-size: clamp(1.5rem, 3vw, 2.1rem); font-stretch: 115%; font-weight: 650; line-height: 1.25; letter-spacing: -0.01em; max-width: 24ch; }
+.about .say { margin-top: 1.25rem; color: var(--purple); }
+.bench { width: 100%; height: auto; }
+.fields { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--ink); border: var(--line); }
+.fields li { background: var(--white); padding: clamp(1.4rem, 3.5vw, 2.5rem) 0.5rem; text-align: center; font-size: clamp(1.1rem, 2.2vw, 1.6rem); font-stretch: 115%; font-weight: 750; letter-spacing: -0.01em; }
+.iot { max-width: none; background: var(--purple); color: var(--white); text-align: center; padding: 0.9rem 1rem; font-size: clamp(1.1rem, 2vw, 1.35rem); font-weight: 650; }
+.made .pic img { aspect-ratio: 1; }
+.founder { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 3rem; }
+.year { font-size: clamp(4rem, 11vw, 8rem); font-stretch: 115%; font-weight: 750; line-height: 0.9; letter-spacing: -0.03em; color: var(--purple); }
+
 /* Tables */
 .table { overflow-x: auto; border: var(--line); background: var(--white); }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -310,6 +321,10 @@ tbody th { font-weight: 500; color: var(--slate); }
   .steps.three { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 699px) {
+  .made { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .made .pic { padding: 0.5rem; }
+  .made .text { padding: 0.8rem; }
+  .made h3 { font-size: 1.05rem; }
   .shots.rows-art { gap: 1rem; }
   .shots.rows-art > li { display: grid; grid-template-columns: 8.5rem 1fr; align-items: center; }
   .shots.rows-art .pic { border-bottom: 0; border-right: var(--line); padding: 0.6rem; height: 100%; display: grid; align-items: center; }
@@ -317,6 +332,7 @@ tbody th { font-weight: 500; color: var(--slate); }
 }
 @media (min-width: 700px) { .shots.two, .shots.four { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) {
+  .fields { grid-template-columns: repeat(4, 1fr); }
   .shots.three { grid-template-columns: repeat(3, 1fr); }
   .shots.four { grid-template-columns: repeat(4, 1fr); gap: 0; }
   .shots.four { padding-right: 2px; }
